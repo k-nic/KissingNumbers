@@ -1,0 +1,179 @@
+{
+  "shell": {
+    "shell_size": 196560,
+    "profile": {
+      "0,128,0": 4320,
+      "32,96,0": 122880,
+      "64,64,0": 69120,
+      "128,0,0": 240
+    },
+    "fibres": 4320,
+    "frame_classes": 135
+  },
+  "records": {
+    "d26": {
+      "status": "PASS",
+      "integer_layers": {
+        "0,0,128": 4,
+        "0,64,64": 128,
+        "0,96,32": 512,
+        "0,128,0": 4064,
+        "32,64,32": 8192,
+        "32,96,0": 122880,
+        "64,0,64": 64,
+        "64,32,32": 128,
+        "64,64,0": 64960,
+        "128,0,0": 176
+      },
+      "deletion_types": {
+        "0,128,0": 256,
+        "64,64,0": 4160,
+        "128,0,0": 64
+      },
+      "fibre_state_histogram": [
+        {
+          "deleted": 0,
+          "inserted": 0,
+          "fibres": 3264
+        },
+        {
+          "deleted": 1,
+          "inserted": 0,
+          "fibres": 12
+        },
+        {
+          "deleted": 2,
+          "inserted": 0,
+          "fibres": 8
+        },
+        {
+          "deleted": 3,
+          "inserted": 0,
+          "fibres": 12
+        },
+        {
+          "deleted": 4,
+          "inserted": 8,
+          "fibres": 1024
+        }
+      ],
+      "distinct_endpoints_by_layer": {
+        "fibre": 4096,
+        "row": 64,
+        "E8": 0,
+        "BW": 256
+      },
+      "row_endpoints_outside_fibre_layer": 64,
+      "deletions_outside_midpoint_endpoints": 64,
+      "poles": 4,
+      "midpoint_lifts_per_edge": {
+        "fibre": {
+          "2": 4096
+        },
+        "row": {
+          "2": 64
+        },
+        "E8": {},
+        "BW": {
+          "2": 256
+        }
+      },
+      "frame_blocks": {
+        "starting_section": 201172,
+        "section_off_equator": 9028,
+        "starting_interior": 308,
+        "fixed_exterior": 200864,
+        "exterior_projections": 2601,
+        "signed_axes": 20,
+        "cubes": 14,
+        "five_dimensional_copies": 4,
+        "template_size": 26,
+        "template_contact_pairs": 1,
+        "final_interior": 348,
+        "largest_reduced_denominator": 159
+      }
+    },
+    "d29": {
+      "status": "PASS",
+      "integer_layers": {
+        "0,0,128": 40,
+        "0,64,64": 2416,
+        "0,128,0": 4320,
+        "32,64,32": 64250,
+        "32,96,0": 122880,
+        "64,0,64": 506,
+        "64,32,32": 580,
+        "64,64,0": 36950,
+        "80,0,48": 1,
+        "96,0,32": 75,
+        "128,0,0": 212
+      },
+      "deletion_types": {
+        "64,64,0": 32170,
+        "128,0,0": 28
+      },
+      "fibre_state_histogram": [
+        {
+          "deleted": 0,
+          "inserted": 0,
+          "fibres": 293
+        },
+        {
+          "deleted": 4,
+          "inserted": 8,
+          "fibres": 9
+        },
+        {
+          "deleted": 6,
+          "inserted": 10,
+          "fibres": 9
+        },
+        {
+          "deleted": 8,
+          "inserted": 12,
+          "fibres": 13
+        },
+        {
+          "deleted": 8,
+          "inserted": 16,
+          "fibres": 3993
+        },
+        {
+          "deleted": 10,
+          "inserted": 14,
+          "fibres": 2
+        },
+        {
+          "deleted": 12,
+          "inserted": 16,
+          "fibres": 1
+        }
+      ],
+      "distinct_endpoints_by_layer": {
+        "fibre": 32170,
+        "row": 548,
+        "E8": 28,
+        "BW": 0
+      },
+      "row_endpoints_outside_fibre_layer": 0,
+      "deletions_outside_midpoint_endpoints": 0,
+      "poles": 40,
+      "midpoint_lifts_per_edge": {
+        "fibre": {
+          "2": 32125
+        },
+        "row": {
+          "1": 192,
+          "2": 194
+        },
+        "E8": {
+          "1": 1,
+          "2": 37
+        },
+        "BW": {}
+      },
+      "exceptional_shell_index": 5924,
+      "exceptional_product": 96
+    }
+  }
+}

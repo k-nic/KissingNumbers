@@ -1,0 +1,70 @@
+{
+  "record": "d29",
+  "integer_layers": {
+    "0,0,128": 40,
+    "0,64,64": 2416,
+    "0,128,0": 4320,
+    "32,64,32": 64250,
+    "32,96,0": 122880,
+    "64,0,64": 506,
+    "64,32,32": 580,
+    "64,64,0": 36950,
+    "80,0,48": 1,
+    "96,0,32": 75,
+    "128,0,0": 212
+  },
+  "deletion_types": {
+    "64,64,0": 32170,
+    "128,0,0": 28
+  },
+  "fibre_state_histogram": [
+    {
+      "deleted": 0,
+      "inserted": 0,
+      "fibres": 293
+    },
+    {
+      "deleted": 4,
+      "inserted": 8,
+      "fibres": 9
+    },
+    {
+      "deleted": 6,
+      "inserted": 10,
+      "fibres": 9
+    },
+    {
+      "deleted": 8,
+      "inserted": 12,
+      "fibres": 13
+    },
+    {
+      "deleted": 8,
+      "inserted": 16,
+      "fibres": 3993
+    },
+    {
+      "deleted": 10,
+      "inserted": 14,
+      "fibres": 2
+    },
+    {
+      "deleted": 12,
+      "inserted": 16,
+      "fibres": 1
+    }
+  ],
+  "distinct_endpoints_by_layer": {
+    "fibre": 32170,
+    "row": 548,
+    "E8": 28,
+    "BW": 0
+  },
+  "row_endpoints_outside_fibre_layer": 0,
+  "deletions_outside_midpoint_endpoints": 0,
+  "exceptional_points": 1,
+  "exceptional_shell_conflicts_per_point": [
+    1
+  ],
+  "exceptional_distinct_shell_conflicts": 1
+}

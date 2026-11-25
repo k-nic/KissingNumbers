@@ -1,0 +1,29 @@
+{
+  "coordinate_archive": "closed25-31(4).zip",
+  "archive_sha256": "f5758b302e218054cf953fba878ade6fc923721bb6676c1d0ea74891c1aa0ff5",
+  "coordinate_members": {
+    "d26": {
+      "archive_member": "closed25-31/26/r26_201212_coordinates.npz",
+      "sha256": "48181388295b4a427ebe509724a8138a3a97000fb67e5aa9e92262fe40970025",
+      "distributed_as": "data/d26_coordinates.npz"
+    },
+    "d29": {
+      "archive_member": "closed25-31/29/coordinates29_232230.npz",
+      "sha256": "66a515c03aff33122f4eb06920a9b7f6d13728aefb4e3bead12be80c7cf91c71",
+      "distributed_as": "data/d29_coordinates.npz"
+    }
+  },
+  "scale": "The exact rows are in squared norm 128 in both supplied NPZ files.",
+  "section26": {
+    "origin": "https://github.com/k-nic/KissingNumbers/blob/dadcb2940f7c3c3bd478b0543931d3eef9f4bd65/version1/certificates/data/d27_certificate.npz",
+    "parent_compact_sha256": "8b704bb49503e3a4f6ad6b567690a7a2a9abfb30600f453313eb0510e6d29a94",
+    "operation": "Select added_integer rows whose zero-based coordinate 25 is zero, delete that coordinate, then sort the resulting 26-dimensional rows numerically and lexicographically.",
+    "reference_section_gzip_sha256": "5c49a45f7076f63c3bf4468e86ad20b64aa6b29a36c6d76715ede6df4a388551",
+    "distributed_as": "data/d26_section.npz",
+    "number_of_rows": 9028
+  },
+  "frame26": {
+    "distributed_as": "data/d26_blocks.json",
+    "source": "Geometric parameters of the 201212-point construction. All four template copies are reconstructed and compared to the attached exact coordinates."
+  }
+}

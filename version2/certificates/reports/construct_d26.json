@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "record": "d26",
+  "retained_leech_points": 192080,
+  "deleted_leech_points": 4480,
+  "added_integer_points": 9028,
+  "rational_points": 104,
+  "cardinality": 201212,
+  "all_compatible_leech_vectors_retained": true,
+  "canonical_hashes": {
+    "integer_rows_sha256": "b0e3fac2d70d7ed26e09e689e84c3863bf2962b2a3057f6358bb0c2c9425b7d7",
+    "rational_rows_sha256": "ae7ff2f0c763cd3285df7c678985a987c18b80426ae7154545ac0ea4a0037ab1"
+  },
+  "seconds": 3.626
+}

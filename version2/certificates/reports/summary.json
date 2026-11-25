@@ -1,0 +1,13 @@
+{
+  "status": "ALL CHECKS PASS",
+  "records": [
+    "d26",
+    "d29"
+  ],
+  "exact": true,
+  "unordered_pairs_by_record": {
+    "d26": 20243033866,
+    "d29": 26965270335
+  },
+  "total_unordered_pairs_covered": 47208304201
+}

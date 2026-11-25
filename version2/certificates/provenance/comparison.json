@@ -1,0 +1,52 @@
+{
+  "checked": "2026-11-25",
+  "repository": "https://github.com/alexlegeartis/KissingNumbers",
+  "revision": "b752a6fd7c9b34b63fe027970ab391aacc5c659a",
+  "revision_date": "2026-11-25T07:00:53Z",
+  "register_url": "https://github.com/alexlegeartis/KissingNumbers/blob/b752a6fd7c9b34b63fe027970ab391aacc5c659a/README.md",
+  "readme_sha256": "cc6c0a8f83b6d20d8a7392c0928c502f09fe2e59a1a1a0bc06c1a7d1ff83179f",
+  "results_md_sha256": "176368034c23808f48b934b46c04d546ca926bab85ac4bffe8ec5d2df1613353",
+  "selected_rows": "comparison-rows.md",
+  "prior_release": "https://github.com/k-nic/KissingNumbers/tree/dadcb2940f7c3c3bd478b0543931d3eef9f4bd65/version1",
+  "records": {
+    "d26": {
+      "dimension": 26,
+      "previous_version_0_1": 201192,
+      "kravatskiy": 201204,
+      "version_0_2": 201212,
+      "gain_over_kravatskiy": 8,
+      "record_revision": "2a06f9629c99daa4d45f94396f81ea1244bd644f",
+      "record_date": "2026-11-20T13:53:25Z",
+      "proof_url": "https://github.com/alexlegeartis/KissingNumbers/tree/2a06f9629c99daa4d45f94396f81ea1244bd644f/verifications/improved/dim26-section-rational-kernel",
+      "proof_readme_sha256": "88b0b9cf2ea78d7c75f5e00e89bf909e369441d4912b76335d5abf359c579cc9",
+      "common_exterior": 200864,
+      "reference_interior": 340,
+      "reference_kernel_sha256": "def190cd3baa02773d867610b54151ad374d3fe6f0a424382ebeac63e806cb9e"
+    },
+    "d29": {
+      "dimension": 29,
+      "previous_version_0_1": 232153,
+      "kravatskiy": 232157,
+      "version_0_2": 232230,
+      "gain_over_kravatskiy": 73,
+      "record_revision": "4e148069246da34e4326168e7e9f9dae745705ca",
+      "record_date": "2026-11-19T09:07:09Z",
+      "proof_url": "https://github.com/alexlegeartis/KissingNumbers/tree/4e148069246da34e4326168e7e9f9dae745705ca/verifications/improved/dim29-even-grid-exchange",
+      "proof_readme_sha256": "2c64a0931ba10d847a484cd6e129b88b4ef91271119b4135073d5b3690a37452",
+      "reference_rows_le_int16_sha256": "80aa09bd7b78170e2693cf221980eec312a7ac54e619218d3d5eb90b1fd7eecf",
+      "reference_integer_layers": {
+        "0,0,128": 40,
+        "0,64,64": 2240,
+        "0,128,0": 4320,
+        "32,64,32": 64514,
+        "32,96,0": 122880,
+        "64,0,64": 489,
+        "64,32,32": 552,
+        "64,64,0": 36830,
+        "80,0,48": 8,
+        "96,0,32": 72,
+        "128,0,0": 212
+      }
+    }
+  }
+}

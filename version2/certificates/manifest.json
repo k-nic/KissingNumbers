@@ -1,0 +1,106 @@
+{
+  "format": "kissing-26-29-v0.2",
+  "date": "2026-11-25",
+  "squared_norm": 128,
+  "inner_product_limit": 64,
+  "primary_records": [
+    "d26",
+    "d29"
+  ],
+  "octad": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    10,
+    11,
+    23
+  ],
+  "records": {
+    "d26": {
+      "dimension": 26,
+      "cardinality": 201212,
+      "integer_points": 201108,
+      "rational_points": 104,
+      "coordinates": "data/d26_coordinates.npz",
+      "certificate": "data/d26_certificate.npz",
+      "source_filename": "26/r26_201212_coordinates.npz",
+      "source_sha256": "48181388295b4a427ebe509724a8138a3a97000fb67e5aa9e92262fe40970025",
+      "source_coordinate_multiplier": 1,
+      "canonical_hashes": {
+        "integer_rows_sha256": "b0e3fac2d70d7ed26e09e689e84c3863bf2962b2a3057f6358bb0c2c9425b7d7",
+        "rational_rows_sha256": "ae7ff2f0c763cd3285df7c678985a987c18b80426ae7154545ac0ea4a0037ab1"
+      },
+      "integer_layer_counts": {
+        "0,0,128": 4,
+        "0,64,64": 128,
+        "0,96,32": 512,
+        "0,128,0": 4064,
+        "32,64,32": 8192,
+        "32,96,0": 122880,
+        "64,0,64": 64,
+        "64,32,32": 128,
+        "64,64,0": 64960,
+        "128,0,0": 176
+      },
+      "retained_leech_points": 192080,
+      "deleted_leech_points": 4480,
+      "added_integer_points": 9028,
+      "deletion_type_counts": {
+        "0,128,0": 256,
+        "64,64,0": 4160,
+        "128,0,0": 64
+      },
+      "midpoint_points": 8832,
+      "midpoint_distinct_bodies": 4416,
+      "structure": "data/d26_structure.json",
+      "frame_template": "data/d26_blocks.json",
+      "section": "data/d26_section.npz",
+      "all_compatible_leech_vectors_retained": true,
+      "unforced_deletion_count": 0
+    },
+    "d29": {
+      "dimension": 29,
+      "cardinality": 232230,
+      "integer_points": 232230,
+      "rational_points": 0,
+      "coordinates": "data/d29_coordinates.npz",
+      "certificate": "data/d29_certificate.npz",
+      "source_filename": "29/coordinates29_232230.npz",
+      "source_sha256": "66a515c03aff33122f4eb06920a9b7f6d13728aefb4e3bead12be80c7cf91c71",
+      "source_coordinate_multiplier": 1,
+      "canonical_hashes": {
+        "integer_rows_sha256": "3675c465c219c0e542f881356774f85dc9d67cb7ad0f83cfb805d0e808138233",
+        "rational_rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "integer_layer_counts": {
+        "0,0,128": 40,
+        "0,64,64": 2416,
+        "0,128,0": 4320,
+        "32,64,32": 64250,
+        "32,96,0": 122880,
+        "64,0,64": 506,
+        "64,32,32": 580,
+        "64,64,0": 36950,
+        "80,0,48": 1,
+        "96,0,32": 75,
+        "128,0,0": 212
+      },
+      "retained_leech_points": 164362,
+      "deleted_leech_points": 32198,
+      "added_integer_points": 67868,
+      "deletion_type_counts": {
+        "64,64,0": 32170,
+        "128,0,0": 28
+      },
+      "midpoint_points": 64905,
+      "midpoint_distinct_bodies": 32549,
+      "structure": "data/d29_structure.json",
+      "all_compatible_leech_vectors_retained": true,
+      "unforced_deletion_count": 0
+    }
+  },
+  "comparison": "provenance/comparison.json",
+  "provenance": "provenance/inputs.json"
+}

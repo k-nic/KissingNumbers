@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "record": "d26",
+  "dimension": 26,
+  "cardinality": 201212,
+  "exact": true,
+  "tolerance": null,
+  "integer_geometry": {
+    "integer_points": 201108,
+    "antipodal_pairs": 100464,
+    "unpaired_points": 180,
+    "unordered_pairs_covered": 20222113278,
+    "maximum_inner_product": 64,
+    "kernel": "binary64 exact integers",
+    "absolute_sum_bound": 1664
+  },
+  "rational_geometry": {
+    "rational_points": 104,
+    "rational_core_pairs": 20915232,
+    "rational_rational_pairs": 5356,
+    "maximum_affected_unit_product_numerator": 1,
+    "maximum_affected_unit_product_denominator": 2,
+    "maximum_affected_unit_product_approx": 0.5
+  },
+  "total_unordered_pairs_covered": 20243033866,
+  "canonical_hashes": {
+    "integer_rows_sha256": "b0e3fac2d70d7ed26e09e689e84c3863bf2962b2a3057f6358bb0c2c9425b7d7",
+    "rational_rows_sha256": "ae7ff2f0c763cd3285df7c678985a987c18b80426ae7154545ac0ea4a0037ab1"
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seconds": 13.154
+}
