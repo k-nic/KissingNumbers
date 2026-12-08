@@ -1,0 +1,153 @@
+[
+  {
+    "additional_margin_check": {
+      "pairs": 26723406,
+      "pairs_above_threshold": 2416,
+      "scope": "every rational/shell pair and every exceptional pair except different circles of one class",
+      "unscaled_threshold": "16 - 1/20000"
+    },
+    "additional_rational_points": 123,
+    "auxiliary_rational_points": 5,
+    "binary64_coordinates_reproduced": true,
+    "certificate_sha256": "9c1e833046d06eba996cbe785f8490c16d2175374db7dbce8eba628e5c922ceb",
+    "circle_point_counts_by_number_of_retained_shell_contacts": {
+      "275": 2913
+    },
+    "circle_points": 2913,
+    "circles_per_class": [
+      552,
+      286,
+      133
+    ],
+    "deleted_shell_points": 2001,
+    "dimension": 25,
+    "exact_equality_witness_positive_4_supports_one_based": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "exceptional_pairs_escalated_to_exact_field_comparison": 11890,
+    "full_shell_pairs_at_16_before_deletions": 452088000,
+    "maximum_distinct_inner_product": 16,
+    "pair_classes": {
+      "exceptional__exceptional": {
+        "at_16": 172,
+        "pairs": 4607130
+      },
+      "retained_shell__circle": {
+        "at_16": 801075,
+        "pairs": 566750367
+      },
+      "retained_shell__rational": {
+        "at_16": 0,
+        "pairs": 23930757
+      },
+      "retained_shell__retained_shell": {
+        "at_16": 443162898,
+        "pairs": 18926504961
+      }
+    },
+    "pairs_at_16": 443964145,
+    "points": 197595,
+    "rational_shell_pairs_escalated_to_exact_rational_comparison": 457,
+    "result": "PASS",
+    "retained_shell_points": 194559,
+    "shell_points_before_deletions": 196560,
+    "shell_sign_orbits": 1059,
+    "split_owners": 59,
+    "squared_norm": 32,
+    "unit_maxdot": "1/2",
+    "unordered_pairs": 19521793215
+  },
+  {
+    "antipodal_pairs_among_integral_rows": 100387,
+    "central_rays": 128,
+    "contacts": 441154669,
+    "coordinate_file_sha256": "f8a3053f0c946eb2f724c25c8967bf57c2ca095c82018a2a256dfeedef50f047",
+    "deleted": 4566,
+    "dimension": 26,
+    "endpoints_of_complementary_block_midpoints": 64,
+    "endpoints_of_octad_block_midpoints": 4096,
+    "endpoints_shared_between_mixed_midpoint_families": 0,
+    "equatorial": 191994,
+    "general_rays": 214,
+    "guards": 86,
+    "layers_by_squared_norms": {
+      "0,0,128": 4,
+      "0,64,64": 128,
+      "0,96,32": 512,
+      "32,64,32": 8192,
+      "64,0,64": 64,
+      "64,32,32": 128
+    },
+    "marked_splits": 64,
+    "maximum_cosine_involving_a_ray_at_most": "499999955/1000000000",
+    "mixed_midpoint_endpoints": 4160,
+    "mixed_shell_frames": 135,
+    "off_equatorial_integral": 9028,
+    "points": 201236,
+    "pure_midpoint_endpoints": 256,
+    "result": "PASS",
+    "unit_maxdot": "1/2",
+    "unordered_pairs": 20247863230
+  },
+  {
+    "antipodal_pairs_among_integral_rows": 115280,
+    "contacts": 395955053,
+    "coordinate_file_sha256": "049bbaa3435ab6693b4eb38d905475921771ab9754ce50afa59fe56c9cdec783",
+    "deleted": 32240,
+    "dimension": 29,
+    "endpoints_of_complementary_block_midpoints": 590,
+    "endpoints_of_octad_block_midpoints": 32216,
+    "endpoints_shared_between_mixed_midpoint_families": 588,
+    "equatorial": 164320,
+    "layers_by_squared_norms": {
+      "0,0,128": 40,
+      "0,64,64": 2416,
+      "32,64,32": 64294,
+      "64,0,64": 516,
+      "64,32,32": 756,
+      "80,0,48": 8,
+      "96,0,32": 42
+    },
+    "mixed_midpoint_endpoints": 32218,
+    "mixed_shell_frames": 135,
+    "off_equatorial_integral": 68072,
+    "points": 232392,
+    "pure_midpoint_endpoints": 22,
+    "result": "PASS",
+    "unit_maxdot": "1/2",
+    "unordered_pairs": 27002904636
+  },
+  {
+    "antipodal_pairs_among_integral_rows": 123504,
+    "contacts": 381132356,
+    "coordinate_file_sha256": "1630c4a966a0cdaa75a7daf11eaf36c49feb7c3f11090b941b5ce4909139ed1e",
+    "deleted": 47164,
+    "dimension": 30,
+    "endpoints_of_complementary_block_midpoints": 970,
+    "endpoints_of_octad_block_midpoints": 47144,
+    "endpoints_shared_between_mixed_midpoint_families": 950,
+    "equatorial": 149396,
+    "layers_by_squared_norms": {
+      "0,0,128": 60,
+      "0,64,64": 3680,
+      "32,64,32": 94224,
+      "64,0,64": 1012,
+      "64,32,32": 928
+    },
+    "mixed_midpoint_endpoints": 47164,
+    "mixed_shell_frames": 135,
+    "off_equatorial_integral": 99904,
+    "points": 249300,
+    "pure_midpoint_endpoints": 0,
+    "result": "PASS",
+    "unit_maxdot": "1/2",
+    "unordered_pairs": 31075120350
+  }
+]
